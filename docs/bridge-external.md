@@ -310,11 +310,13 @@ checkpoint 保存，新会话不能重置它。超限或 Expert 失败后 `stopp
 
 ## 可引用的现有证据与局部验证
 
-原实测记录及完整请求、review、runtime、耗时资料保存在仓库外：
+实测牌局与主要结果见 [2026-10-24 做庄探索](archive/legacy-boards/2026-10-24-board1.md)。
+筛选后的代表性证据保存在本机 `~/Documents/Codex/archives/bridge-coup/2026-12-25-legacy/bridge-session-2026-10-24-0007-assets/`：
 
-- `/Users/tingranwang/Documents/bridge-session-2026-10-24-0007.md`
-- `/Users/tingranwang/Documents/bridge-session-2026-10-24-0007-assets/decision-1.json`
-- 同目录 `decision-3.json`、`commit-2.json`、`public-ledger.json`、`player/`、`reviewer/`。
+- `decision-1.json`、`decision-3.json`、`commit-2.json`
+- `public-ledger.json`、`claim-basis.json`、牌局全牌及结果截图
+
+更完整的 Legacy 资料定位和淘汰范围见 [Legacy 归档](archive/legacy-2026-12-25.md)。
 
 这些是已有探索的生产调用证据，不是本正式入口的新实战验收，也不证明棋力。
 `Tests/BridgePlayingTests/ExternalBoardTests.swift` 从正式 session 接口检查建议、实际

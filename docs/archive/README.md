@@ -16,6 +16,10 @@ inside the attached bundle, not behind that tag. Keep the downloaded checksums
 and recovery instructions with the archive. Publication/restore status is
 reported on [issue #54](https://github.com/absurdwall/bridge-coup/issues/54).
 
+## December 2026 Legacy
+
+The later [Legacy handoff](legacy-2026-12-25.md) records the paused project, selected teaching records, unfinished Spec #61 acceptance and private evidence location.
+
 ## Retrieving an original file
 
 After verifying the asset checksums, restore in a separate directory:
