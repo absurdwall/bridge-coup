@@ -40,8 +40,9 @@ Claim 对话框先核对“申请的剩余墩数”和显示的定约结果，�
 
 ## 既有材料（仅供开发时局部复用）
 
-- `/Users/tingranwang/Documents/bridge-session-2026-10-24-0007.md`
-- 同名 `-assets/` 中 `initial-visible.png`、`last-trick-2.png`、`current-visible.png`、`claim-accepted.png`、`score-board1.png`、`comparison-groups.png`、`double-dummy.png`。
+- [2026-10-24 做庄探索的牌局记录](../../../../docs/archive/legacy-boards/2026-10-24-board1.md)。
+- 筛选后的原始资料在本机 `~/Documents/Codex/archives/bridge-coup/2026-12-25-legacy/bridge-session-2026-10-24-0007-assets/`。
+- 归档附件中 `initial-visible.png`、`last-trick-2.png`、`current-visible.png`、`claim-accepted.png`、`score-board1.png`、`comparison-groups.png`、`double-dummy.png`。
 - `public-ledger.json`、`decision-1.json`、`decision-3.json` 和 `claim-basis.json`。
 
 这些是已结束的探索第 1 副，不是下一次运行的实时输入。正常运行无需这些旧附件；新记录始终引用本次截图／入口证据。
