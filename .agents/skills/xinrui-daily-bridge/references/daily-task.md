@@ -2,7 +2,7 @@
 
 本任务使用 Codex 桌面端正规 schedule task。用户选择：**每天 09:00，America/New_York**。平台赛事日期仍从新睿读取。每次调用本 skill，只处理一副，完成后返回结果和中文记录链接。日程不负责唤醒、解锁或登录。
 
-以下为 2026-10-24 部署配置快照；日常执行读取此配置，不另建 schedule。正规日程已激活，当前状态以正规任务最新读回为准，见下列外部配置证据及读回路径；可变状态不作为本 skill 的固定执行要求。
+以下为现有任务的历史配置和恢复入口。项目已进入 Legacy，任务已暂停；只有用户明确恢复后才核对最新任务、部署与平台状态。主分支的旧入口与历史 v3/v7 部署必须分别核对。
 
 | 设置 | 值 |
 |---|---|
@@ -10,13 +10,16 @@
 | skill | `/Users/tingranwang/.codex/worktrees/daily-bridge-integration/bridge-coup/.agents/skills/xinrui-daily-bridge/SKILL.md` |
 | bridge_repository | `/Users/tingranwang/.codex/worktrees/daily-bridge-integration/bridge-coup` |
 | codex_runtime | `/Users/tingranwang/.nvm/versions/node/v24.12.0/bin/codex`；本轮读回 0.160.0，沿用生产模型配置 |
-| records | `/Users/tingranwang/Documents/xinrui-daily-bridge/` |
+| records | `~/Library/Application Support/BridgeCoup/records/xinrui-daily-bridge/` |
 | task id／名称 | `automation`；“新睿每日单副” |
 | 类型／目标聊天 | thread heartbeat／`01a16c74-47e8-7bb1-988e-7a91adee00f3` |
-| 配置证据 | `/Users/tingranwang/Documents/bridge-daily-implementation-2026-10-24/schedule-config.md` |
+| 历史部署记录 | `~/Documents/Codex/archives/bridge-coup/2026-12-25-legacy/bridge-spec61-implementation-2026-10-25/deployment.md` |
+| 历史牌局与绑定记录 | `~/Documents/Codex/archives/bridge-coup/2026-12-25-legacy/xinrui-daily-bridge/`（见 [Legacy 记录](../../../../docs/archive/legacy-2026-12-25.md)） |
 | 正规任务读回 | `/Users/tingranwang/.codex/automations/automation/automation.toml` |
 
-integration checkout 在 PR #60 等待用户批准合入期间保留，作为当前部署路径。合并或清理前，先更新正规日程与此处路径、核对能运行同一 skill／入口，再归档部署 checkout。缺少 checkout／runtime 时保存并报告配置缺失。后续启用或路径变化以正规任务的新读回同步状态。
+PR #60 已合并，后续未合并的 PR #65 历史部署 checkout 仍保留。恢复时先核对该 checkout、入口版本及当前 skill，主分支旧入口不得直接代替 v3/v7 历史部署。缺少 checkout／runtime 时保存并报告配置缺失。后续启用或路径变化以正规任务的新读回同步状态。
+
+任务已暂停。将来的新记录写入上表 records，首次恢复时先核对历史牌局与当前平台。2026-11-07 未完成牌的原 Expert 绝对期限已过，不能重建；待核实原赛事已结束或不可用后才可绑定新副。历史快照的旧绝对路径由 Legacy 归档相对目录定位，不作为运行输入。
 
 需要更新正规任务时，可用以下自然语言作为 prompt 主体，填入上表实际路径；现有任务优先更新：
 
